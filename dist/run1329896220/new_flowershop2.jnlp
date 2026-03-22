@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="new_flowershop2.jnlp">
+  <information>
+    <title>new_flowershop2</title>
+    <vendor>sathi</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="lib\postgresql-42.7.7.jar" size="1098916" download="eager" />
+    <jar href="new_flowershop2.jar" size="47968131" download="eager" />
+  </resources>
+  <applet-desc  width="800" height="600" main-class="com.javafx.main.NoJavaFXFallback"  name="new_flowershop2" >
+    <param name="requiredFXVersion" value="8.0+"/>
+  </applet-desc>
+  <jfx:javafx-desc  width="800" height="600" main-class="com.flowershop.controllers.MainApp"  name="new_flowershop2" />
+  <update check="always"/>
+</jnlp>

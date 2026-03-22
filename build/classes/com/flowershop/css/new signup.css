@@ -1,0 +1,88 @@
+/* 🌸 Main Background */
+.anchor-pane {
+    -fx-background-color: linear-gradient(to right, #76ac9c, #b2dfdb);
+}
+
+/* 🌿 Right Side Pane */
+.pane {
+    -fx-background-color: #f2eaea;
+    -fx-background-radius: 125 0 0 125;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 20, 0, 0, 0);
+}
+
+/* 🏷️ Labels */
+.label {
+    -fx-text-fill: #4e4e4e;
+    -fx-font-family: "Poppins SemiBold";
+}
+
+/* ✏️ Text Fields & Password Fields — popup style */
+.text-field,
+.password-field {
+    -fx-background-color: #f2eaea;
+    -fx-background-radius: 0 20 0 20;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 0 20 0 20;
+    -fx-border-width: 1.2;
+    -fx-font-family: "Poppins";
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+    -fx-prompt-text-fill: #9e9e9e;
+
+    /* Popup (3D) effect */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 2, 2);
+    -fx-padding: 6 10 6 10;
+}
+
+/* 🌸 Focused field — glow with flower pink */
+.text-field:focused,
+.password-field:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #ec407a;
+    -fx-effect: dropshadow(gaussian, rgba(236,64,122,0.35), 10, 0, 0, 0);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* 🌷 Sign Up Button */
+.button {
+    -fx-background-color: linear-gradient(to right, #f48fb1, #ec407a);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-background-radius: 25;
+    -fx-font-family: "Poppins SemiBold";
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to right, #ec407a, #f06292);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* 💌 Hyperlink */
+.hyperlink {
+    -fx-text-fill: #ec407a;
+    -fx-font-family: "Poppins Medium";
+    -fx-font-size: 13px;
+    -fx-underline: false;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: #d81b60;
+    -fx-underline: true;
+}
+
+/* 🩵 Text Elements */
+.text {
+    -fx-fill: #333333;
+    -fx-font-smoothing-type: lcd;
+}
+
+/* 🌼 Flower Shop Title */
+.label[style*="Rage Italic"] {
+    -fx-text-fill: #f8bbd0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 2, 2);
+}

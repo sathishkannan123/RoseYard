@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/models/Product.java</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/Product.fxml</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/add_product.fxml</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/AddProductController.java</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/Login1Controller.java</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/models/CartItem.java</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/ProductController.java</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/db/DBUtil.java</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/signup1.fxml</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/Signup1Controller.java</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/Billing.fxml</file>
+            <file>file:/C:/Users/sathi/Documents/new_flowershop2/src/com/flowershop/controllers/BillingController.java</file>
+        </group>
+    </open-files>
+</project-private>

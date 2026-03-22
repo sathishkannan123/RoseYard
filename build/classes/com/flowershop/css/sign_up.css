@@ -1,0 +1,80 @@
+/* 🌸 Background: Lavender + Light Pink gradient */
+.anchor-pane {
+    -fx-background-color: linear-gradient(to bottom right, #f8e6ff, #ffe6f2);
+    -fx-background-radius: 20;
+}
+
+/* 💜 TextFields and PasswordFields */
+.text-field, .password-field {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 30;
+    -fx-border-color: #d8b7dd;
+    -fx-border-radius: 30;
+    -fx-border-width: 2;
+    -fx-text-fill: #4a326f;
+    -fx-font-size: 15px;
+    -fx-prompt-text-fill: #b68cb8;
+    -fx-effect: dropshadow(gaussian, rgba(214, 140, 180, 0.3), 8, 0.4, 0, 0);
+	 -fx-background-color: linear-gradient(to bottom right, #cfa9e9, #e4bdcf);
+    -fx-effect: dropshadow(gaussian, rgba(255, 153, 204, 0.8), 15, 0.6, 0, 2);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #ffb6c1;
+    -fx-effect: dropshadow(gaussian, rgba(255, 182, 193, 0.6), 15, 0.5, 0, 0);
+}
+
+/* 🌼 Labels */
+.label {
+    -fx-text-fill: #6b478f;
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+}
+
+/* 🌷 Buttons */
+.button {
+    -fx-background-color: linear-gradient(to bottom right, #d8b7dd, #ffb6c1);
+    -fx-background-radius: 25;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+    -fx-border-radius: 25;
+    -fx-effect: dropshadow(gaussian, rgba(255, 182, 193, 0.5), 10, 0.5, 0, 2);
+    -fx-transition: 0.3s;
+}
+
+/* ✨ Hover Glow Effect */
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #cfa9e9, #ff9ecb);
+    -fx-effect: dropshadow(gaussian, rgba(255, 153, 204, 0.8), 15, 0.6, 0, 2);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* 💫 Pressed Effect */
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom right, #b57edc, #ff80aa);
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+/* 💐 Heading Text */
+.text {
+    -fx-fill: linear-gradient(to right, #b57edc, #ff99cc);
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255, 153, 204, 0.6), 20, 0.5, 2, 2);
+}
+
+/* 🌺 Optional “Card” Style for Form Section */
+.form-pane {
+    -fx-background-color: rgba(255, 255, 255, 0.8);
+    -fx-background-radius: 25;
+    -fx-effect: dropshadow(gaussian, rgba(200, 150, 220, 0.4), 15, 0.4, 0, 5);
+    -fx-padding: 25;
+    -fx-border-color: #f0c9e0;
+    -fx-border-radius: 25;
+}

@@ -1,0 +1,97 @@
+/* 🌸 Product Page Professional Theme */
+
+/* Root Background */
+.anchor-pane, .flow-pane {
+    -fx-background-color: linear-gradient(to bottom right, #fce4ec, #f3e5f5);
+}
+
+/* 🌼 Product Card Style */
+.vbox {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #f8bbd0;
+    -fx-border-radius: 15;
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 2);
+    -fx-transition: all 0.3s ease-in-out;
+}
+
+.vbox:hover {
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(136,14,79,0.4), 15, 0, 0, 4);
+}
+
+/* 🌺 Product Labels */
+.label {
+    -fx-text-fill: #4a148c;
+    -fx-font-weight: bold;
+}
+
+/* Price Label */
+.label-price {
+    -fx-text-fill: #880e4f;
+    -fx-font-size: 14px;
+}
+
+/* 🌸 Add to Cart Button */
+.button {
+    -fx-background-color: linear-gradient(to right, #ec407a, #ab47bc);
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+    -fx-padding: 6 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);
+    -fx-font-family: "Arial";
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to right, #f06292, #ba68c8);
+}
+
+/* 🛒 Cart Table */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #f3e5f5;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 1);
+}
+
+.table-view .column-header {
+    -fx-background-color: #f8bbd0;
+    -fx-text-fill: #4a148c;
+    -fx-font-weight: bold;
+}
+
+.table-view .cell {
+    -fx-font-size: 13px;
+}
+
+/* 💰 Total Label */
+.label-total {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6a1b9a;
+}
+
+/* 🔙 Navigation Buttons */
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6a1b9a;
+    -fx-font-weight: bold;
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-text-fill: #d81b60;
+}
+
+/* 🌷 ScrollPane inside FlowPane (if used) */
+.scroll-pane {
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}

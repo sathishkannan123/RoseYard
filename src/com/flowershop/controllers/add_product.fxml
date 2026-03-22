@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1368.0" style="-fx-background-color: linear-gradient(to bottom right, #fff0f5, #f8bbd0);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.flowershop.controllers.AddProductController">
+   <ImageView fitHeight="649.0" fitWidth="837.0" layoutX="-10.0" layoutY="142.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../images/hand-grips-red-rose-removebg-preview.png" />
+      </image>
+   </ImageView>
+
+    <VBox alignment="TOP_CENTER" layoutX="752.0" layoutY="111.0" spacing="15" style="-fx-padding: 30;">
+      <Label layoutX="89.0" layoutY="40.0" prefHeight="42.0" prefWidth="246.0" style="-fx-font-weight: bold;" text=" Add New Flower" textFill="#880e4f">
+         <font>
+            <Font name="Bell MT" size="31.0" />
+         </font>
+      </Label>
+
+        <GridPane hgap="15" vgap="15">
+            <Label prefHeight="22.0" prefWidth="120.0" text="Product Name:" GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <font>
+               <Font name="Bodoni MT" size="18.0" />
+            </font></Label>
+            <TextField fx:id="nameField" prefWidth="250" promptText="Ender Name" style="-fx-background-radius: 55;" stylesheets="@../css/styles.css" GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <font>
+               <Font size="17.0" />
+            </font></TextField>
+
+            <Label prefHeight="22.0" prefWidth="116.0" text="                Price:" GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <font>
+               <Font name="Bodoni MT" size="18.0" />
+            </font></Label>
+            <TextField fx:id="priceField" prefWidth="250" promptText="Ender Price" style="-fx-background-radius: 55;" stylesheets="@../css/styles.css" GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <font>
+               <Font size="17.0" />
+            </font></TextField>
+
+            <Label text="Upload Image:" GridPane.columnIndex="0" GridPane.rowIndex="2">
+            <font>
+               <Font name="Bodoni MT" size="18.0" />
+            </font></Label>
+            <HBox spacing="10" stylesheets="@../css/styles.css" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                <Button onAction="#uploadImage" style="-fx-background-color: #ec407a; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 15;" text="Choose File" />
+                <Label fx:id="imagePathLabel" prefHeight="26.0" prefWidth="94.0" style="-fx-text-fill: #6a1b9a; -fx-font-size: 14; -fx-font-style: italic;" text="No file selected" />
+            </HBox>
+      
+            <ImageView fx:id="previewImage" fitHeight="150" fitWidth="150" preserveRatio="true" style="-fx-border-color: #f48fb1; -fx-border-radius: 10; -fx-padding: 5;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         <columnConstraints>
+            <ColumnConstraints />
+            <ColumnConstraints />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+        </GridPane>
+
+        <HBox alignment="CENTER" spacing="20" stylesheets="@../css/styles.css">
+            <Button onAction="#addProduct" style="-fx-background-color: #ec407a; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 20; -fx-padding: 10 30 10 30;" text="Save" />
+            <Button onAction="#goBack" style="-fx-background-color: #f8bbd0; -fx-text-fill: black; -fx-font-weight: bold; -fx-background-radius: 20; -fx-padding: 10 30 10 30;" text="Back" />
+        </HBox>
+    </VBox>
+   <ImageView blendMode="MULTIPLY" fitHeight="264.0" fitWidth="258.0" layoutX="7.0" layoutY="434.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../images/logo5.png" />
+      </image>
+   </ImageView>
+</AnchorPane>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" minHeight="-Infinity" prefHeight="700.0" prefWidth="1368.0" style="-fx-background-color: linear-gradient(to bottom right, #fff0f5, #f8bbd0);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.flowershop.controllers.ProductController">
+
+    <!-- 🌺 Header -->
+    <HBox alignment="CENTER" prefHeight="64.0" prefWidth="512.0" spacing="30" style="-fx-background-color: white; -fx-border-color: #f48fb1;">
+        <Label prefHeight="46.0" prefWidth="494.0" style="-fx-text-fill: #c2185b; -fx-font-weight: bold;" text="ROSE Yard Flowers Shop">
+         <font>
+            <Font name="Perpetua Titling MT Bold" size="33.0" />
+         </font></Label>
+    </HBox>
+
+    <!-- 🌸 Product & Cart -->
+    <SplitPane dividerPositions="0.6168498168498169" layoutY="60.0" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="636.0" prefWidth="1366">
+        <!-- 🌷 Product Display -->
+        <AnchorPane maxHeight="-Infinity" minHeight="-Infinity" prefHeight="636.0" prefWidth="680.0" style="-fx-background-image: C:\Users\sathi\OneDrive\画像\bunch-amazing-fresh-roses_68e8b0ce-f411-4ecf-8245-ef3ae976d99c_1024x1024.webp;">
+            <VBox alignment="TOP_CENTER" prefHeight="636.0" prefWidth="839.0" spacing="15" style="-fx-padding: 30;">
+                <Label prefHeight="60.0" prefWidth="410.0" style="-fx-text-fill: #880e4f;" text="pick your favourite flower">
+               <font>
+                  <Font name="Cambria Italic" size="38.0" />
+               </font></Label>
+
+                <ScrollPane fitToWidth="true" prefHeight="523.0" prefWidth="666.0" style="-fx-background-color: transparent; -fx-background-radius: 55;" stylesheets="@../css/styles.css">
+                    <FlowPane fx:id="productFlowPane" alignment="CENTER" hgap="25" prefWidth="600" style="-fx-padding: 10;" vgap="25" />
+               <effect>
+                  <Glow />
+               </effect>
+                </ScrollPane>
+            </VBox>
+        </AnchorPane>
+
+        <!-- 🛒 Cart Section -->
+        <AnchorPane>
+            <VBox alignment="TOP_CENTER" spacing="15" style="-fx-padding: 20;">
+                <Label style="-fx-font-size: 24; -fx-font-weight: bold; -fx-text-fill: #6a1b9a;" text="🛒 Your Cart" />
+
+                <TableView fx:id="cartTable" prefHeight="400.0" prefWidth="480.0" style="-fx-background-color: white; -fx-border-color: #ba68c8; -fx-border-width: 2; -fx-border-radius: 5;" stylesheets="@../css/product.css">
+                    <columns>
+                        <TableColumn fx:id="colProduct" prefWidth="292.3333740234375" text="Product" />
+                        <TableColumn fx:id="colQty" prefWidth="37.0" text="Qty" />
+                        <TableColumn fx:id="colPrice" prefWidth="57.0" text="Price" />
+                        <TableColumn fx:id="colTotal" prefWidth="100.6666259765625" text="Total" />
+                    </columns>
+                </TableView>
+
+                <HBox alignment="CENTER_RIGHT" spacing="10">
+                    <Label style="-fx-font-size: 20; -fx-text-fill: #4a148c; -fx-font-weight: bold;" text="Grand Total:" />
+                    <Label fx:id="totalLabel" style="-fx-font-size: 24; -fx-font-weight: bold; -fx-text-fill: #1a237e;" text="₹0.00" />
+                </HBox>
+
+                <HBox alignment="CENTER" spacing="20" stylesheets="@../css/styles.css">
+                    <Button onAction="#goBackHome" style="-fx-background-color: #f8bbd0; -fx-text-fill: black; -fx-font-weight: bold; -fx-background-radius: 20; -fx-padding: 10 25 10 25;" text="⬅ Back" />
+                    <Button onAction="#goToBilling" style="-fx-background-color: #ab47bc; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 20; -fx-padding: 10 25 10 25;" text="Proceed to Billing" />
+                </HBox>
+            </VBox>
+        </AnchorPane>
+    </SplitPane>
+     <Button layoutX="525.0" layoutY="16.0" onAction="#openAddProductPage" prefHeight="34.0" prefWidth="162.0" style="-fx-background-color: #ec407a; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 20; -fx-padding: 8 20 8 20;" stylesheets="@../css/styles.css" text="➕ Add New Flowers" />
+   <Button fx:id="logout" layoutX="1236.0" layoutY="13.0" onAction="#gotologin" prefHeight="33.0" prefWidth="113.0" style="-fx-background-color: #ec407a; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 20; -fx-padding: 8 20 8 20;" stylesheets="@../css/styles.css" text="Logout➧" textAlignment="CENTER" />
+</AnchorPane>
